@@ -1,0 +1,15 @@
+configuration:
+  public_url:
+    name: Address
+    description: The https address people open behind a reverse proxy, such as https://read.example.com. Leave it empty when you open Read by the machine's address.
+  setup_code:
+    name: Setup code
+    description: "The first visit asks for it to make your account: 12 characters or more. Empty, a new one is in the add-on's log at each start (code=)."
+  allow_private:
+    name: Feeds on my network
+    description: Lets Read fetch feeds from your own network.
+  log_level:
+    name: Log level
+    description: debug adds a line for each request.
+network:
+  8080/tcp: The app and its API

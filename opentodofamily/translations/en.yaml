@@ -1,0 +1,10 @@
+# Written by scripts/deploy.mjs.
+configuration:
+  setup_code:
+    name: Setup code
+    description: "A code of your own, of 12 characters or more, that the app asks for when you connect your home. Left empty, a new one is in the log at each start."
+  public_url:
+    name: Address
+    description: "The address people open, such as https://family.example.com. Left empty, it is the one where you connect the home. Set it to move to another one, for example to https."
+network:
+  8080/tcp: The address people open

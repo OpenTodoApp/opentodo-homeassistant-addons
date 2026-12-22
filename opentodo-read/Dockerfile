@@ -1,6 +1,6 @@
 # Home Assistant builds this on the machine that installs it: the server from its released image, on the base image
 # whose bashio reads the add-on's options (run.sh).
-FROM ghcr.io/opentodoapp/opentodoread:0.2.0 AS read
+FROM ghcr.io/opentodoapp/opentodoread:0.3.0 AS read
 
 FROM ghcr.io/home-assistant/base:3.24
 COPY --from=read /opentodoread /usr/bin/opentodoread

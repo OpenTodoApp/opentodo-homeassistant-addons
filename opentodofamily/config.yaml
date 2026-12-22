@@ -1,0 +1,20 @@
+# Written by scripts/deploy.mjs.
+name: OpenTodoFamily
+version: "0.6.0"
+slug: opentodofamily
+description: "Chores, shopping and meals for the people you live with, on your own OpenTodo."
+url: https://github.com/OpenTodoApp/OpenTodoFamily
+arch:
+  - aarch64
+  - amd64
+init: false
+ports:
+  8080/tcp: 8419
+ports_description:
+  8080/tcp: The address people open
+webui: http://[HOST]:[PORT:8080]/
+backup: cold
+options: {}
+schema:
+  setup_code: password?
+  public_url: url?

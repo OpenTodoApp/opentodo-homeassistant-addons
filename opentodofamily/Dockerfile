@@ -1,6 +1,6 @@
 # Written by scripts/deploy.mjs.
 # The app's own image has no shell, and the options of an add-on are read by one.
-FROM ghcr.io/opentodoapp/opentodofamily:0.7.0 AS app
+FROM ghcr.io/opentodoapp/opentodofamily:0.8.0 AS app
 
 FROM ghcr.io/home-assistant/base:3.24
 COPY --from=app /opentodofamily /usr/bin/opentodofamily

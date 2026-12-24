@@ -1,5 +1,5 @@
 name: OpenTodo Read
-version: "0.6.0"
+version: "0.7.0"
 slug: opentodo-read
 description: "A self-hosted reader: everything you follow, down to five articles a day, and a memory of what you keep."
 url: https://github.com/OpenTodoApp/opentodo-homeassistant-addons/tree/main/opentodo-read

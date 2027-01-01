@@ -1,0 +1,22 @@
+# Written by scripts/deploy.mjs.
+name: OpenTodo Wall
+version: "0.1.0"
+slug: opentodowall
+description: "Pictures, notes, links and tasks side by side, on a wall of your own"
+url: https://github.com/OpenTodoApp/OpenTodoWall
+arch:
+  - aarch64
+  - amd64
+init: false
+ports:
+  8080/tcp: 8421
+ports_description:
+  8080/tcp: The address people open
+webui: http://[HOST]:[PORT:8080]/
+backup: cold
+options:
+  allow_private: false
+schema:
+  setup_code: password?
+  public_url: url?
+  allow_private: bool

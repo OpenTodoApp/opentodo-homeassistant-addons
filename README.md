@@ -7,6 +7,7 @@ This repository holds add-ons (Home Assistant now calls them apps) that run on y
 - [OpenTodo](opentodo/): the open-source, local-first task manager.
 - [OpenTodoFamily](opentodofamily/): chores, shopping and meals for the people you live with, on your OpenTodo.
 - [OpenTodo Read](opentodo-read/): a self-hosted reader.
+- [OpenTodo Wall](opentodowall/): pictures, notes, links and tasks side by side, on walls of your own.
 
 Add-ons need Home Assistant OS or a Supervised installation. Home Assistant Container and Core have no add-ons: run OpenTodo with Docker next to Home Assistant instead ([guide](https://open-todo.app/docs/self-hosting/docker/)), and add the [OpenTodo integration](https://open-todo.app/docs/home-assistant/) to see your tasks in Home Assistant.
 
